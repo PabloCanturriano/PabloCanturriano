@@ -72,5 +72,4 @@
                                                                                                                           
   ## 📬 Contact   
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-pjcanturriano-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.
-  com/in/pjcanturriano)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-pjcanturriano-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/pjcanturriano)
