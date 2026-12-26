@@ -2,7 +2,7 @@
    
   **React · React Native · Node.js · TypeScript**                                                                         
                                                                                                                         
-  Front-End / FullStack Software Engineer with 7+ years building production apps — from internet banking platforms and ERP
+  Front-End / FullStack Software Engineer with 8+ years building production apps — from internet banking platforms and ERP
    systems to SaaS products and mobile apps. Currently at **BairesDev**, working on ad-campaign management platforms for
   international clients.                                                                                                  
                   
@@ -63,10 +63,10 @@
 
   | Company | Role | Period |
   |---|---|---|
-  | BairesDev | Front-End Software Engineer | Jan 2022 – Present |
-  | Banco BHD León | Front-End Software Engineer | Oct 2020 – Dec 2021 |
-  | ATL Software | FullStack Software Engineer | Jan 2018 – Sep 2020 |                                                    
-  | CoreShift | Full-Stack Software Engineer | Apr 2017 – Dec 2018 |
+  | BairesDev | Senior Software Engineer | May 2023 – Present |
+  | Banco BHD León | Software Engineer | Oct 2021 – Apr 2023 |
+  | ATL Software | Full-Stack Software Engineer | Jan 2019 – Sep 2021 |                                                    
+  | CoreShift | Full-Stack Software Engineer | Apr 2018 – Dec 2018 |
                                                                                                                           
   ---             
                                                                                                                           
